@@ -45,7 +45,7 @@ To get started with Spring Boot, you can create a new project using Spring Initi
 # Example
 Here's a simple example of a Spring Boot application:
 _**1. pom.xml (for Maven):**_
-```
+```xml
 <dependencies>
     <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -54,7 +54,7 @@ _**1. pom.xml (for Maven):**_
 </dependencies>
 ```
 _**2. Application Class:**_
-```
+```java
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.web.bind.annotation.GetMapping;

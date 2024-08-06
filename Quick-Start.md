@@ -96,4 +96,5 @@ management.endpoints.web.exposure.include=health,info,metrics
 * **Actuator:** Monitor and manage your application with built-in endpoints.
 * **Application Properties:** Centralize your configuration settings.
 * **Server Configuration:** Customize embedded server settings easily.
+
 Spring Boot streamlines Java application development by providing these tools and configurations, making it easier to build robust, production-ready applications quickly.

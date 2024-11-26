@@ -241,7 +241,7 @@ This pattern keeps your code modular, maintains a clear separation of concerns, 
 * **Annotations Used:**
   * `@RestController`: Combines `@Controller` and `@ResponseBody`, meaning the controller returns JSON or XML responses directly, which is typical in RESTful APIs.
   * `@RequestMapping`: Maps the class or method to a specific URL path, making it accessible over HTTP.
-  * `@GetMapping`, `@PostMapping`, `@PutMapping`, and `@DeleteMapping`: Specialized versions of @RequestMapping for handling specific HTTP request methods.
+  * `@GetMapping`, `@PostMapping`, `@PutMapping`, and `@DeleteMapping`: Specialized versions of `@RequestMapping` for handling specific HTTP request methods.
 ## 5. Dependency Injection (DI)
 * **Purpose:** DI is a technique used to pass dependencies (objects that a class needs) from outside the class rather than having the class instantiate them itself. This promotes loose coupling and enhances testability.
 * **Example:** `UserService` and `UserRepository` are injected into the `UserController` and `UserService`, respectively, using `@Autowired`. Spring manages these dependencies and injects them where needed.

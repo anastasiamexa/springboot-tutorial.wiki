@@ -292,5 +292,6 @@ _5. Delete a User:_
 3. **Service** → Executes business logic and interacts with `UserRepository`.
 4. **Repository** → Interacts with the database, performing CRUD operations on `User`.
 5. **Database** → Stores, retrieves, updates, or deletes the requested data.
+![image](https://github.com/user-attachments/assets/26abfb27-198d-4b84-ae61-53961883ab18)
 
 By breaking down each layer and operation, you can see how each component works together to enable efficient CRUD operations in a Spring Boot application using Hibernate and JPA. This structure promotes scalability, testability, and maintainability, which are essential for robust application development.

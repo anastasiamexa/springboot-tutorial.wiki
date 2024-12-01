@@ -255,9 +255,9 @@ Form to edit an existing user.
 # Testing the Application
 1. Start the Application: Run the Spring Boot application.
 2. Access the App in a Browser:
-  * List users: `http://localhost:8080/users`
-  * Create user: `http://localhost:8080/users/create`
-  * Edit user: `http://localhost:8080/users/edit/{id}`
+    * List users: `http://localhost:8080/users`
+    * Create user: `http://localhost:8080/users/create`
+    * Edit user: `http://localhost:8080/users/edit/{id}`
 3. CRUD Operations: Perform create, read, update, and delete operations using the web interface.
 
 This implementation demonstrates how to use Thymeleaf as the view layer in a Spring Boot MVC CRUD application, enabling dynamic HTML rendering and interactive user interfaces.
